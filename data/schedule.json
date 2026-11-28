@@ -1213,13 +1213,6 @@
    "phase": "regular",
    "games": [
     {
-     "home": "PIT",
-     "away": "DEN",
-     "kickoff": "2026-11-27T20:00Z",
-     "espn_game_id": "401873083",
-     "status": "STATUS_SCHEDULED"
-    },
-    {
      "home": "LAR",
      "away": "GB",
      "kickoff": "2026-11-26T01:00Z",
@@ -1245,6 +1238,13 @@
      "away": "KC",
      "kickoff": "2026-11-27T01:20Z",
      "espn_game_id": "401873082",
+     "status": "STATUS_FINAL"
+    },
+    {
+     "home": "PIT",
+     "away": "DEN",
+     "kickoff": "2026-11-27T20:00Z",
+     "espn_game_id": "401873083",
      "status": "STATUS_FINAL"
     },
     {

@@ -1,21 +1,11 @@
 [
  {
-  "id": "13272",
-  "espn_id": null,
-  "name": "Carson Beck",
-  "team": "ARI",
-  "number": 19,
-  "depth": 1,
-  "injury": "Out",
-  "exp": 0
- },
- {
   "id": "260",
   "espn_id": 11394,
   "name": "Josh Johnson",
   "team": "ARI",
   "number": 9,
-  "depth": 2,
+  "depth": 1,
   "injury": null,
   "exp": 18
  },
@@ -25,7 +15,7 @@
   "name": "Gardner Minshew II",
   "team": "ARI",
   "number": 15,
-  "depth": 3,
+  "depth": 2,
   "injury": "IR",
   "exp": 7
  },
@@ -35,9 +25,19 @@
   "name": "Kedon Slovis",
   "team": "ARI",
   "number": 15,
-  "depth": 4,
+  "depth": 3,
   "injury": null,
   "exp": 2
+ },
+ {
+  "id": "13272",
+  "espn_id": null,
+  "name": "Carson Beck",
+  "team": "ARI",
+  "number": 19,
+  "depth": 4,
+  "injury": "Out",
+  "exp": 0
  },
  {
   "id": "13428",
@@ -560,22 +560,12 @@
   "exp": 0
  },
  {
-  "id": "6797",
-  "espn_id": 4038941,
-  "name": "Justin Herbert",
-  "team": "LAC",
-  "number": 10,
-  "depth": 1,
-  "injury": "Questionable",
-  "exp": 6
- },
- {
   "id": "12773",
   "espn_id": null,
   "name": "DJ Uiagalelei",
   "team": "LAC",
   "number": 7,
-  "depth": 2,
+  "depth": 1,
   "injury": null,
   "exp": 1
  },
@@ -585,9 +575,19 @@
   "name": "Jake Browning",
   "team": "LAC",
   "number": 6,
-  "depth": 3,
+  "depth": 2,
   "injury": null,
   "exp": 7
+ },
+ {
+  "id": "6797",
+  "espn_id": 4038941,
+  "name": "Justin Herbert",
+  "team": "LAC",
+  "number": 10,
+  "depth": 3,
+  "injury": "Out",
+  "exp": 6
  },
  {
   "id": "7610",
@@ -726,7 +726,7 @@
   "team": "MIN",
   "number": 1,
   "depth": 3,
-  "injury": "Questionable",
+  "injury": null,
   "exp": 7
  },
  {
@@ -996,7 +996,7 @@
   "team": "SEA",
   "number": 2,
   "depth": 2,
-  "injury": "Questionable",
+  "injury": null,
   "exp": 7
  },
  {
@@ -1006,7 +1006,7 @@
   "team": "SEA",
   "number": 6,
   "depth": 4,
-  "injury": "Questionable",
+  "injury": null,
   "exp": 1
  },
  {
@@ -1030,24 +1030,24 @@
   "exp": 1
  },
  {
-  "id": "8183",
-  "espn_id": null,
-  "name": "Brock Purdy",
-  "team": "SF",
-  "number": 13,
-  "depth": 1,
-  "injury": "Questionable",
-  "exp": 4
- },
- {
   "id": "7527",
   "espn_id": null,
   "name": "Mac Jones",
   "team": "SF",
   "number": 10,
-  "depth": 2,
+  "depth": 1,
   "injury": null,
   "exp": 5
+ },
+ {
+  "id": "8183",
+  "espn_id": null,
+  "name": "Brock Purdy",
+  "team": "SF",
+  "number": 13,
+  "depth": 2,
+  "injury": "Out",
+  "exp": 4
  },
  {
   "id": "12477",
