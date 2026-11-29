@@ -70,23 +70,13 @@
   "exp": 15
  },
  {
-  "id": "6768",
-  "espn_id": 4241479,
-  "name": "Tua Tagovailoa",
-  "team": "ATL",
-  "number": 1,
-  "depth": 3,
-  "injury": null,
-  "exp": 6
- },
- {
   "id": "13602",
   "espn_id": null,
   "name": "Jack Strand",
   "team": "ATL",
   "number": 18,
-  "depth": 4,
-  "injury": null,
+  "depth": 3,
+  "injury": "Out",
   "exp": 0
  },
  {
@@ -476,7 +466,7 @@
   "team": "IND",
   "number": 4,
   "depth": 2,
-  "injury": null,
+  "injury": "Out",
   "exp": 5
  },
  {
@@ -716,7 +706,7 @@
   "team": "MIN",
   "number": 11,
   "depth": 2,
-  "injury": null,
+  "injury": "Out",
   "exp": 10
  },
  {
@@ -736,7 +726,7 @@
   "team": "MIN",
   "number": 12,
   "depth": 4,
-  "injury": null,
+  "injury": "Out",
   "exp": 1
  },
  {
@@ -786,7 +776,7 @@
   "team": "NO",
   "number": 11,
   "depth": 2,
-  "injury": null,
+  "injury": "Out",
   "exp": 5
  },
  {
