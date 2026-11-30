@@ -80,6 +80,16 @@
   "exp": 0
  },
  {
+  "id": "5870",
+  "espn_id": 3917792,
+  "name": "Daniel Jones",
+  "team": "ATL",
+  "number": 17,
+  "depth": 99,
+  "injury": null,
+  "exp": 7
+ },
+ {
   "id": "3257",
   "espn_id": 2578570,
   "name": "Jacoby Brissett",
@@ -168,6 +178,16 @@
   "depth": 2,
   "injury": null,
   "exp": 8
+ },
+ {
+  "id": "10217",
+  "espn_id": null,
+  "name": "Clayton Tune",
+  "team": "BUF",
+  "number": 6,
+  "depth": 99,
+  "injury": null,
+  "exp": 3
  },
  {
   "id": "9228",

@@ -1,151 +1,13 @@
 {
  "season": 2026,
  "week": "12",
- "updated": "2026-11-30T20:00:59+00:00",
+ "updated": "2026-11-30T23:05:43+00:00",
  "players": {
-  "6804": {
-   "sources": {
-    "rotowire": 16.41
-   },
-   "avg": 16.41
-  },
-  "9758": {
-   "sources": {
-    "rotowire": 21.25
-   },
-   "avg": 21.25
-  },
-  "12545": {
-   "sources": {
-    "rotowire": 15.68
-   },
-   "avg": 15.68
-  },
-  "3294": {
-   "sources": {
-    "rotowire": 20.55
-   },
-   "avg": 20.55
-  },
-  "7523": {
-   "sources": {
-    "rotowire": 19.72
-   },
-   "avg": 19.72
-  },
-  "12773": {
-   "sources": {
-    "rotowire": 12.05
-   },
-   "avg": 12.05
-  },
-  "1373": {
-   "sources": {
-    "rotowire": 17.8
-   },
-   "avg": 17.8
-  },
-  "12494": {
-   "sources": {
-    "rotowire": 12.52
-   },
-   "avg": 12.52
-  },
-  "421": {
-   "sources": {
-    "rotowire": 13.35
-   },
-   "avg": 13.35
-  },
-  "4984": {
-   "sources": {
-    "rotowire": 19.6
-   },
-   "avg": 19.6
-  },
   "11560": {
    "sources": {
     "rotowire": 20.49
    },
    "avg": 20.49
-  },
-  "9228": {
-   "sources": {
-    "rotowire": 13.79
-   },
-   "avg": 13.79
-  },
-  "11565": {
-   "sources": {
-    "rotowire": 16.33
-   },
-   "avg": 16.33
-  },
-  "4017": {
-   "sources": {
-    "rotowire": 15.15
-   },
-   "avg": 15.15
-  },
-  "3257": {
-   "sources": {
-    "rotowire": 12.66
-   },
-   "avg": 12.66
-  },
-  "9229": {
-   "sources": {
-    "rotowire": 13.16
-   },
-   "avg": 13.16
-  },
-  "260": {
-   "sources": {
-    "rotowire": 13.35
-   },
-   "avg": 13.35
-  },
-  "4943": {
-   "sources": {
-    "rotowire": 14.36
-   },
-   "avg": 14.36
-  },
-  "12522": {
-   "sources": {
-    "rotowire": 12.14
-   },
-   "avg": 12.14
-  },
-  "4046": {
-   "sources": {
-    "rotowire": 16.37
-   },
-   "avg": 16.37
-  },
-  "4892": {
-   "sources": {
-    "rotowire": 14.93
-   },
-   "avg": 14.93
-  },
-  "11566": {
-   "sources": {
-    "rotowire": 21.18
-   },
-   "avg": 21.18
-  },
-  "11559": {
-   "sources": {
-    "rotowire": 11.32
-   },
-   "avg": 11.32
-  },
-  "11292": {
-   "sources": {
-    "rotowire": 13.51
-   },
-   "avg": 13.51
   },
   "13269": {
    "sources": {
@@ -153,17 +15,17 @@
    },
    "avg": 11.53
   },
-  "7527": {
+  "11292": {
    "sources": {
-    "rotowire": 10.9
+    "rotowire": 13.51
    },
-   "avg": 10.9
+   "avg": 13.51
   },
-  "6770": {
+  "9758": {
    "sources": {
-    "rotowire": 22.19
+    "rotowire": 21.25
    },
-   "avg": 22.19
+   "avg": 21.25
   },
   "4972": {
    "sources": {
@@ -171,17 +33,71 @@
    },
    "avg": 11.14
   },
-  "11563": {
+  "11566": {
    "sources": {
-    "rotowire": 13.72
+    "rotowire": 21.18
    },
-   "avg": 13.72
+   "avg": 21.18
   },
-  "1166": {
+  "260": {
    "sources": {
-    "rotowire": 17.07
+    "rotowire": 13.35
    },
-   "avg": 17.07
+   "avg": 13.35
+  },
+  "421": {
+   "sources": {
+    "rotowire": 13.35
+   },
+   "avg": 13.35
+  },
+  "3257": {
+   "sources": {
+    "rotowire": 12.66
+   },
+   "avg": 12.66
+  },
+  "7523": {
+   "sources": {
+    "rotowire": 19.72
+   },
+   "avg": 19.72
+  },
+  "9229": {
+   "sources": {
+    "rotowire": 13.16
+   },
+   "avg": 13.16
+  },
+  "11557": {
+   "sources": {
+    "rotowire": 14.04
+   },
+   "avg": 14.04
+  },
+  "11559": {
+   "sources": {
+    "rotowire": 11.32
+   },
+   "avg": 11.32
+  },
+  "3294": {
+   "sources": {
+    "rotowire": 20.55
+   },
+   "avg": 20.55
+  },
+  "4017": {
+   "sources": {
+    "rotowire": 15.15
+   },
+   "avg": 15.15
+  },
+  "12773": {
+   "sources": {
+    "rotowire": 12.05
+   },
+   "avg": 12.05
   },
   "3163": {
    "sources": {
@@ -189,11 +105,95 @@
    },
    "avg": 19.78
   },
-  "11557": {
+  "12545": {
    "sources": {
-    "rotowire": 14.04
+    "rotowire": 15.68
    },
-   "avg": 14.04
+   "avg": 15.68
+  },
+  "4943": {
+   "sources": {
+    "rotowire": 14.36
+   },
+   "avg": 14.36
+  },
+  "4046": {
+   "sources": {
+    "rotowire": 16.37
+   },
+   "avg": 16.37
+  },
+  "1373": {
+   "sources": {
+    "rotowire": 17.8
+   },
+   "avg": 17.8
+  },
+  "6770": {
+   "sources": {
+    "rotowire": 22.19
+   },
+   "avg": 22.19
+  },
+  "9228": {
+   "sources": {
+    "rotowire": 13.8
+   },
+   "avg": 13.8
+  },
+  "6804": {
+   "sources": {
+    "rotowire": 16.41
+   },
+   "avg": 16.41
+  },
+  "11563": {
+   "sources": {
+    "rotowire": 13.72
+   },
+   "avg": 13.72
+  },
+  "12494": {
+   "sources": {
+    "rotowire": 12.52
+   },
+   "avg": 12.52
+  },
+  "4984": {
+   "sources": {
+    "rotowire": 19.6
+   },
+   "avg": 19.6
+  },
+  "11565": {
+   "sources": {
+    "rotowire": 16.33
+   },
+   "avg": 16.33
+  },
+  "12522": {
+   "sources": {
+    "rotowire": 12.14
+   },
+   "avg": 12.14
+  },
+  "1166": {
+   "sources": {
+    "rotowire": 17.07
+   },
+   "avg": 17.07
+  },
+  "4892": {
+   "sources": {
+    "rotowire": 14.86
+   },
+   "avg": 14.86
+  },
+  "7527": {
+   "sources": {
+    "rotowire": 10.9
+   },
+   "avg": 10.9
   }
  }
 }
