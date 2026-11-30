@@ -46,7 +46,7 @@
   "team": "ARI",
   "number": 18,
   "depth": 5,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
@@ -236,7 +236,7 @@
   "team": "CIN",
   "number": 9,
   "depth": 1,
-  "injury": null,
+  "injury": "Questionable",
   "exp": 6
  },
  {
@@ -266,7 +266,7 @@
   "team": "CLE",
   "number": 4,
   "depth": 1,
-  "injury": null,
+  "injury": "Out",
   "exp": 9
  },
  {
@@ -276,7 +276,7 @@
   "team": "CLE",
   "number": 6,
   "depth": 2,
-  "injury": null,
+  "injury": "Out",
   "exp": 1
  },
  {
@@ -296,7 +296,7 @@
   "team": "CLE",
   "number": 15,
   "depth": 4,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
@@ -766,7 +766,7 @@
   "team": "NO",
   "number": 6,
   "depth": 1,
-  "injury": null,
+  "injury": "Questionable",
   "exp": 1
  },
  {
@@ -996,7 +996,7 @@
   "team": "SEA",
   "number": 6,
   "depth": 4,
-  "injury": null,
+  "injury": "Out",
   "exp": 1
  },
  {
@@ -1146,7 +1146,7 @@
   "team": "WAS",
   "number": 16,
   "depth": 4,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
