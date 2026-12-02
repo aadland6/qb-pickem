@@ -1,11 +1,31 @@
 [
  {
+  "id": "13272",
+  "espn_id": null,
+  "name": "Carson Beck",
+  "team": "ARI",
+  "number": 19,
+  "depth": 1,
+  "injury": "Out",
+  "exp": 0
+ },
+ {
+  "id": "11648",
+  "espn_id": null,
+  "name": "Kedon Slovis",
+  "team": "ARI",
+  "number": 15,
+  "depth": 2,
+  "injury": null,
+  "exp": 2
+ },
+ {
   "id": "260",
   "espn_id": 11394,
   "name": "Josh Johnson",
   "team": "ARI",
   "number": 9,
-  "depth": 1,
+  "depth": 3,
   "injury": null,
   "exp": 18
  },
@@ -15,29 +35,9 @@
   "name": "Gardner Minshew II",
   "team": "ARI",
   "number": 15,
-  "depth": 2,
+  "depth": 4,
   "injury": "IR",
   "exp": 7
- },
- {
-  "id": "11648",
-  "espn_id": null,
-  "name": "Kedon Slovis",
-  "team": "ARI",
-  "number": 15,
-  "depth": 3,
-  "injury": null,
-  "exp": 2
- },
- {
-  "id": "13272",
-  "espn_id": null,
-  "name": "Carson Beck",
-  "team": "ARI",
-  "number": 19,
-  "depth": 4,
-  "injury": "Out",
-  "exp": 0
  },
  {
   "id": "13428",
@@ -75,7 +75,7 @@
   "name": "Jack Strand",
   "team": "ATL",
   "number": 18,
-  "depth": 3,
+  "depth": 4,
   "injury": "Out",
   "exp": 0
  },
@@ -84,7 +84,7 @@
   "espn_id": 3917792,
   "name": "Daniel Jones",
   "team": "ATL",
-  "number": 17,
+  "number": 6,
   "depth": 99,
   "injury": null,
   "exp": 7
@@ -216,7 +216,7 @@
   "team": "CAR",
   "number": 16,
   "depth": 3,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
@@ -280,13 +280,23 @@
   "exp": 3
  },
  {
+  "id": "12524",
+  "espn_id": null,
+  "name": "Shedeur Sanders",
+  "team": "CLE",
+  "number": 2,
+  "depth": 1,
+  "injury": null,
+  "exp": 1
+ },
+ {
   "id": "4017",
   "espn_id": 3122840,
   "name": "Deshaun Watson",
   "team": "CLE",
   "number": 4,
-  "depth": 1,
-  "injury": "Out",
+  "depth": 2,
+  "injury": "IR",
   "exp": 9
  },
  {
@@ -295,18 +305,8 @@
   "name": "Dillon Gabriel",
   "team": "CLE",
   "number": 6,
-  "depth": 2,
-  "injury": "Out",
-  "exp": 1
- },
- {
-  "id": "12524",
-  "espn_id": null,
-  "name": "Shedeur Sanders",
-  "team": "CLE",
-  "number": 2,
   "depth": 3,
-  "injury": null,
+  "injury": "Out",
   "exp": 1
  },
  {
@@ -570,14 +570,14 @@
   "exp": 0
  },
  {
-  "id": "12773",
-  "espn_id": null,
-  "name": "DJ Uiagalelei",
+  "id": "6797",
+  "espn_id": 4038941,
+  "name": "Justin Herbert",
   "team": "LAC",
-  "number": 7,
+  "number": 10,
   "depth": 1,
-  "injury": null,
-  "exp": 1
+  "injury": "Out",
+  "exp": 6
  },
  {
   "id": "6111",
@@ -590,24 +590,24 @@
   "exp": 7
  },
  {
-  "id": "6797",
-  "espn_id": 4038941,
-  "name": "Justin Herbert",
-  "team": "LAC",
-  "number": 10,
-  "depth": 3,
-  "injury": "Out",
-  "exp": 6
- },
- {
   "id": "7610",
   "espn_id": null,
   "name": "Trey Lance",
   "team": "LAC",
   "number": 5,
-  "depth": 4,
+  "depth": 3,
   "injury": "IR",
   "exp": 5
+ },
+ {
+  "id": "12773",
+  "espn_id": null,
+  "name": "DJ Uiagalelei",
+  "team": "LAC",
+  "number": 7,
+  "depth": 4,
+  "injury": null,
+  "exp": 1
  },
  {
   "id": "421",
@@ -780,14 +780,14 @@
   "exp": 0
  },
  {
-  "id": "12545",
+  "id": "11562",
   "espn_id": null,
-  "name": "Tyler Shough",
+  "name": "Spencer Rattler",
   "team": "NO",
-  "number": 6,
+  "number": 2,
   "depth": 1,
-  "injury": "Questionable",
-  "exp": 1
+  "injury": null,
+  "exp": 2
  },
  {
   "id": "7538",
@@ -800,14 +800,14 @@
   "exp": 5
  },
  {
-  "id": "11562",
+  "id": "12545",
   "espn_id": null,
-  "name": "Spencer Rattler",
+  "name": "Tyler Shough",
   "team": "NO",
-  "number": 2,
+  "number": 6,
   "depth": 3,
-  "injury": null,
-  "exp": 2
+  "injury": "Out",
+  "exp": 1
  },
  {
   "id": "1979",
@@ -840,6 +840,16 @@
   "exp": 11
  },
  {
+  "id": "10215",
+  "espn_id": null,
+  "name": "Jake Haener",
+  "team": "NYG",
+  "number": 13,
+  "depth": 3,
+  "injury": null,
+  "exp": 3
+ },
+ {
   "id": "12508",
   "espn_id": null,
   "name": "Jaxson Dart",
@@ -855,16 +865,6 @@
   "name": "Clayton Thorson",
   "team": "NYG",
   "number": 0,
-  "depth": 99,
-  "injury": null,
-  "exp": 3
- },
- {
-  "id": "10215",
-  "espn_id": null,
-  "name": "Jake Haener",
-  "team": "NYG",
-  "number": 13,
   "depth": 99,
   "injury": null,
   "exp": 3
@@ -1006,7 +1006,7 @@
   "team": "SEA",
   "number": 2,
   "depth": 2,
-  "injury": null,
+  "injury": "IR",
   "exp": 7
  },
  {
@@ -1040,24 +1040,24 @@
   "exp": 1
  },
  {
-  "id": "7527",
-  "espn_id": null,
-  "name": "Mac Jones",
-  "team": "SF",
-  "number": 10,
-  "depth": 1,
-  "injury": null,
-  "exp": 5
- },
- {
   "id": "8183",
   "espn_id": null,
   "name": "Brock Purdy",
   "team": "SF",
   "number": 13,
-  "depth": 2,
+  "depth": 1,
   "injury": "Out",
   "exp": 4
+ },
+ {
+  "id": "7527",
+  "espn_id": null,
+  "name": "Mac Jones",
+  "team": "SF",
+  "number": 10,
+  "depth": 2,
+  "injury": null,
+  "exp": 5
  },
  {
   "id": "12477",
@@ -1086,7 +1086,7 @@
   "team": "TB",
   "number": 16,
   "depth": 2,
-  "injury": null,
+  "injury": "Out",
   "exp": 7
  },
  {
