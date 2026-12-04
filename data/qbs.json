@@ -16,7 +16,7 @@
   "team": "ARI",
   "number": 19,
   "depth": 2,
-  "injury": "Doubtful",
+  "injury": "Out",
   "exp": 0
  },
  {
@@ -256,7 +256,7 @@
   "team": "CIN",
   "number": 9,
   "depth": 1,
-  "injury": "Questionable",
+  "injury": null,
   "exp": 6
  },
  {
@@ -534,7 +534,7 @@
   "espn_id": null,
   "name": "Carter Bradley",
   "team": "JAX",
-  "number": 10,
+  "number": 14,
   "depth": 99,
   "injury": null,
   "exp": 2
@@ -566,7 +566,7 @@
   "team": "KC",
   "number": 19,
   "depth": 3,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
@@ -616,7 +616,7 @@
   "team": "LAR",
   "number": 9,
   "depth": 1,
-  "injury": null,
+  "injury": "Questionable",
   "exp": 17
  },
  {
@@ -636,7 +636,7 @@
   "team": "LAR",
   "number": 15,
   "depth": 3,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
@@ -1004,7 +1004,7 @@
   "espn_id": 3059989,
   "name": "Nick Mullens",
   "team": "SEA",
-  "number": 14,
+  "number": 17,
   "depth": 2,
   "injury": null,
   "exp": 9
@@ -1028,16 +1028,6 @@
   "depth": 4,
   "injury": null,
   "exp": 1
- },
- {
-  "id": "11065",
-  "espn_id": null,
-  "name": "Adrian Martinez",
-  "team": "SEA",
-  "number": 9,
-  "depth": 99,
-  "injury": null,
-  "exp": 3
  },
  {
   "id": "4936",
