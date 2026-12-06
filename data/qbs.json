@@ -76,7 +76,7 @@
   "team": "ATL",
   "number": 18,
   "depth": 4,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
@@ -236,7 +236,7 @@
   "team": "CHI",
   "number": 11,
   "depth": 2,
-  "injury": null,
+  "injury": "Out",
   "exp": 14
  },
  {
@@ -256,7 +256,7 @@
   "team": "CIN",
   "number": 9,
   "depth": 1,
-  "injury": "Questionable",
+  "injury": null,
   "exp": 6
  },
  {
@@ -275,7 +275,7 @@
   "name": "Sean Clifford",
   "team": "CIN",
   "number": 4,
-  "depth": 99,
+  "depth": 3,
   "injury": null,
   "exp": 3
  },
@@ -316,7 +316,7 @@
   "team": "CLE",
   "number": 15,
   "depth": 4,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
@@ -576,7 +576,7 @@
   "team": "LAC",
   "number": 10,
   "depth": 1,
-  "injury": "Questionable",
+  "injury": null,
   "exp": 6
  },
  {
@@ -586,7 +586,7 @@
   "team": "LAC",
   "number": 6,
   "depth": 2,
-  "injury": null,
+  "injury": "Out",
   "exp": 7
  },
  {
@@ -1046,7 +1046,7 @@
   "team": "SF",
   "number": 13,
   "depth": 1,
-  "injury": "Questionable",
+  "injury": null,
   "exp": 4
  },
  {
@@ -1056,7 +1056,7 @@
   "team": "SF",
   "number": 10,
   "depth": 2,
-  "injury": "Questionable",
+  "injury": null,
   "exp": 5
  },
  {
@@ -1066,7 +1066,7 @@
   "team": "SF",
   "number": 14,
   "depth": 3,
-  "injury": null,
+  "injury": "Out",
   "exp": 1
  },
  {
@@ -1086,7 +1086,7 @@
   "team": "TB",
   "number": 16,
   "depth": 2,
-  "injury": null,
+  "injury": "Out",
   "exp": 7
  },
  {
@@ -1146,7 +1146,7 @@
   "team": "WAS",
   "number": 5,
   "depth": 1,
-  "injury": null,
+  "injury": "Questionable",
   "exp": 2
  },
  {
@@ -1166,7 +1166,7 @@
   "team": "WAS",
   "number": 16,
   "depth": 4,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
