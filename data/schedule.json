@@ -1331,87 +1331,10 @@
    "phase": "regular",
    "games": [
     {
-     "home": "ATL",
-     "away": "DET",
-     "kickoff": "2026-12-06T18:00Z",
-     "espn_game_id": "401873098",
-     "status": "STATUS_IN_PROGRESS"
-    },
-    {
-     "home": "CHI",
-     "away": "JAX",
-     "kickoff": "2026-12-06T18:00Z",
-     "espn_game_id": "401873100",
-     "status": "STATUS_IN_PROGRESS"
-    },
-    {
-     "home": "CLE",
-     "away": "CIN",
-     "kickoff": "2026-12-06T18:00Z",
-     "espn_game_id": "401873097",
-     "status": "STATUS_IN_PROGRESS"
-    },
-    {
-     "home": "TEN",
-     "away": "WAS",
-     "kickoff": "2026-12-06T18:00Z",
-     "espn_game_id": "401873102",
-     "status": "STATUS_IN_PROGRESS"
-    },
-    {
-     "home": "NO",
-     "away": "GB",
-     "kickoff": "2026-12-06T18:00Z",
-     "espn_game_id": "401873099",
-     "status": "STATUS_IN_PROGRESS"
-    },
-    {
-     "home": "NYG",
-     "away": "SF",
-     "kickoff": "2026-12-06T18:00Z",
-     "espn_game_id": "401873095",
-     "status": "STATUS_IN_PROGRESS"
-    },
-    {
-     "home": "TB",
-     "away": "LAC",
-     "kickoff": "2026-12-06T18:00Z",
-     "espn_game_id": "401873101",
-     "status": "STATUS_IN_PROGRESS"
-    },
-    {
-     "home": "DEN",
-     "away": "MIA",
-     "kickoff": "2026-12-06T21:05Z",
-     "espn_game_id": "401873103",
-     "status": "STATUS_SCHEDULED"
-    },
-    {
-     "home": "ARI",
-     "away": "PHI",
-     "kickoff": "2026-12-06T21:05Z",
-     "espn_game_id": "401873104",
-     "status": "STATUS_SCHEDULED"
-    },
-    {
-     "home": "MIN",
-     "away": "CAR",
-     "kickoff": "2026-12-06T21:25Z",
-     "espn_game_id": "401873106",
-     "status": "STATUS_SCHEDULED"
-    },
-    {
-     "home": "NE",
-     "away": "BUF",
-     "kickoff": "2026-12-06T21:25Z",
-     "espn_game_id": "401873105",
-     "status": "STATUS_SCHEDULED"
-    },
-    {
-     "home": "PIT",
-     "away": "HOU",
-     "kickoff": "2026-12-07T01:20Z",
-     "espn_game_id": "401873107",
+     "home": "SEA",
+     "away": "DAL",
+     "kickoff": "2026-12-08T01:15Z",
+     "espn_game_id": "401873108",
      "status": "STATUS_SCHEDULED"
     },
     {
@@ -1422,11 +1345,88 @@
      "status": "STATUS_FINAL"
     },
     {
-     "home": "SEA",
-     "away": "DAL",
-     "kickoff": "2026-12-08T01:15Z",
-     "espn_game_id": "401873108",
-     "status": "STATUS_SCHEDULED"
+     "home": "ATL",
+     "away": "DET",
+     "kickoff": "2026-12-06T18:00Z",
+     "espn_game_id": "401873098",
+     "status": "STATUS_FINAL"
+    },
+    {
+     "home": "CHI",
+     "away": "JAX",
+     "kickoff": "2026-12-06T18:00Z",
+     "espn_game_id": "401873100",
+     "status": "STATUS_FINAL"
+    },
+    {
+     "home": "CLE",
+     "away": "CIN",
+     "kickoff": "2026-12-06T18:00Z",
+     "espn_game_id": "401873097",
+     "status": "STATUS_FINAL"
+    },
+    {
+     "home": "TEN",
+     "away": "WAS",
+     "kickoff": "2026-12-06T18:00Z",
+     "espn_game_id": "401873102",
+     "status": "STATUS_FINAL"
+    },
+    {
+     "home": "NO",
+     "away": "GB",
+     "kickoff": "2026-12-06T18:00Z",
+     "espn_game_id": "401873099",
+     "status": "STATUS_FINAL"
+    },
+    {
+     "home": "NYG",
+     "away": "SF",
+     "kickoff": "2026-12-06T18:00Z",
+     "espn_game_id": "401873095",
+     "status": "STATUS_FINAL"
+    },
+    {
+     "home": "TB",
+     "away": "LAC",
+     "kickoff": "2026-12-06T18:00Z",
+     "espn_game_id": "401873101",
+     "status": "STATUS_FINAL"
+    },
+    {
+     "home": "DEN",
+     "away": "MIA",
+     "kickoff": "2026-12-06T21:05Z",
+     "espn_game_id": "401873103",
+     "status": "STATUS_FINAL"
+    },
+    {
+     "home": "ARI",
+     "away": "PHI",
+     "kickoff": "2026-12-06T21:05Z",
+     "espn_game_id": "401873104",
+     "status": "STATUS_FINAL"
+    },
+    {
+     "home": "MIN",
+     "away": "CAR",
+     "kickoff": "2026-12-06T21:25Z",
+     "espn_game_id": "401873106",
+     "status": "STATUS_FINAL"
+    },
+    {
+     "home": "NE",
+     "away": "BUF",
+     "kickoff": "2026-12-06T21:25Z",
+     "espn_game_id": "401873105",
+     "status": "STATUS_FINAL"
+    },
+    {
+     "home": "PIT",
+     "away": "HOU",
+     "kickoff": "2026-12-07T01:20Z",
+     "espn_game_id": "401873107",
+     "status": "STATUS_FINAL"
     }
    ]
   },

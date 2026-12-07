@@ -1,97 +1,19 @@
 {
  "season": 2026,
  "week": "13",
- "updated": "2026-12-06T18:30:05+00:00",
+ "updated": "2026-12-07T20:36:24+00:00",
  "players": {
-  "7523": {
+  "11560": {
    "sources": {
-    "rotowire": 15.77
+    "rotowire": 16.36
    },
-   "avg": 15.77
-  },
-  "3163": {
-   "sources": {
-    "rotowire": 19.63
-   },
-   "avg": 19.63
-  },
-  "9228": {
-   "sources": {
-    "rotowire": 13.47
-   },
-   "avg": 13.47
-  },
-  "9758": {
-   "sources": {
-    "rotowire": 16.81
-   },
-   "avg": 16.81
-  },
-  "12522": {
-   "sources": {
-    "rotowire": 14.14
-   },
-   "avg": 14.14
-  },
-  "421": {
-   "sources": {
-    "rotowire": 12.3
-   },
-   "avg": 12.3
-  },
-  "11559": {
-   "sources": {
-    "rotowire": 16.21
-   },
-   "avg": 16.21
-  },
-  "11562": {
-   "sources": {
-    "rotowire": 11.9
-   },
-   "avg": 11.9
-  },
-  "12494": {
-   "sources": {
-    "rotowire": 6.75
-   },
-   "avg": 6.75
-  },
-  "11557": {
-   "sources": {
-    "rotowire": 15.14
-   },
-   "avg": 15.14
+   "avg": 16.36
   },
   "3294": {
    "sources": {
-    "rotowire": 15.77
+    "rotowire": 15.82
    },
-   "avg": 15.77
-  },
-  "11565": {
-   "sources": {
-    "rotowire": 14.6
-   },
-   "avg": 14.6
-  },
-  "11566": {
-   "sources": {
-    "rotowire": 18.88
-   },
-   "avg": 18.88
-  },
-  "11648": {
-   "sources": {
-    "rotowire": 12.45
-   },
-   "avg": 12.45
-  },
-  "8183": {
-   "sources": {
-    "rotowire": 19.48
-   },
-   "avg": 19.48
+   "avg": 15.82
   },
   "12524": {
    "sources": {
@@ -99,17 +21,47 @@
    },
    "avg": 11.26
   },
+  "11565": {
+   "sources": {
+    "rotowire": 14.6
+   },
+   "avg": 14.6
+  },
   "1166": {
    "sources": {
-    "rotowire": 16.47
+    "rotowire": 16.48
    },
-   "avg": 16.47
+   "avg": 16.48
   },
-  "6770": {
+  "11562": {
    "sources": {
-    "rotowire": 18.96
+    "rotowire": 11.9
    },
-   "avg": 18.96
+   "avg": 11.9
+  },
+  "4972": {
+   "sources": {
+    "rotowire": 10.96
+   },
+   "avg": 10.96
+  },
+  "11648": {
+   "sources": {
+    "rotowire": 12.49
+   },
+   "avg": 12.49
+  },
+  "421": {
+   "sources": {
+    "rotowire": 12.3
+   },
+   "avg": 12.3
+  },
+  "11557": {
+   "sources": {
+    "rotowire": 15.14
+   },
+   "avg": 15.14
   },
   "6804": {
    "sources": {
@@ -117,17 +69,29 @@
    },
    "avg": 20.21
   },
-  "6797": {
+  "4046": {
    "sources": {
-    "rotowire": 12.04
+    "rotowire": 16.88
    },
-   "avg": 12.04
+   "avg": 16.88
+  },
+  "7523": {
+   "sources": {
+    "rotowire": 15.77
+   },
+   "avg": 15.77
   },
   "11563": {
    "sources": {
-    "rotowire": 16.78
+    "rotowire": 16.82
    },
-   "avg": 16.78
+   "avg": 16.82
+  },
+  "3163": {
+   "sources": {
+    "rotowire": 19.63
+   },
+   "avg": 19.63
   },
   "4892": {
    "sources": {
@@ -135,23 +99,29 @@
    },
    "avg": 15.13
   },
-  "4046": {
+  "6797": {
    "sources": {
-    "rotowire": 16.88
+    "rotowire": 12.04
    },
-   "avg": 16.88
+   "avg": 12.04
   },
-  "11560": {
+  "4984": {
    "sources": {
-    "rotowire": 16.36
+    "rotowire": 20.59
    },
-   "avg": 16.36
+   "avg": 20.59
   },
-  "4972": {
+  "6770": {
    "sources": {
-    "rotowire": 10.92
+    "rotowire": 18.96
    },
-   "avg": 10.92
+   "avg": 18.96
+  },
+  "8183": {
+   "sources": {
+    "rotowire": 19.48
+   },
+   "avg": 19.48
   },
   "11292": {
    "sources": {
@@ -159,17 +129,47 @@
    },
    "avg": 11.89
   },
-  "4984": {
-   "sources": {
-    "rotowire": 20.49
-   },
-   "avg": 20.49
-  },
   "4943": {
    "sources": {
-    "rotowire": 18.2
+    "rotowire": 18.02
    },
-   "avg": 18.2
+   "avg": 18.02
+  },
+  "9758": {
+   "sources": {
+    "rotowire": 16.76
+   },
+   "avg": 16.76
+  },
+  "9228": {
+   "sources": {
+    "rotowire": 13.56
+   },
+   "avg": 13.56
+  },
+  "12494": {
+   "sources": {
+    "rotowire": 6.79
+   },
+   "avg": 6.79
+  },
+  "12522": {
+   "sources": {
+    "rotowire": 14.14
+   },
+   "avg": 14.14
+  },
+  "11566": {
+   "sources": {
+    "rotowire": 18.88
+   },
+   "avg": 18.88
+  },
+  "11559": {
+   "sources": {
+    "rotowire": 16.21
+   },
+   "avg": 16.21
   }
  }
 }

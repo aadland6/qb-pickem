@@ -46,7 +46,7 @@
   "team": "ARI",
   "number": 18,
   "depth": 5,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
@@ -56,7 +56,7 @@
   "team": "ATL",
   "number": 9,
   "depth": 1,
-  "injury": "Questionable",
+  "injury": "Out",
   "exp": 2
  },
  {
@@ -216,7 +216,7 @@
   "team": "CAR",
   "number": 16,
   "depth": 3,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
@@ -226,7 +226,7 @@
   "team": "CHI",
   "number": 18,
   "depth": 1,
-  "injury": null,
+  "injury": "Questionable",
   "exp": 2
  },
  {
@@ -376,7 +376,7 @@
   "team": "DEN",
   "number": 4,
   "depth": 3,
-  "injury": null,
+  "injury": "Out",
   "exp": 5
  },
  {
@@ -726,7 +726,7 @@
   "team": "MIN",
   "number": 11,
   "depth": 2,
-  "injury": null,
+  "injury": "Out",
   "exp": 10
  },
  {
@@ -746,7 +746,7 @@
   "team": "MIN",
   "number": 12,
   "depth": 4,
-  "injury": null,
+  "injury": "Out",
   "exp": 1
  },
  {
@@ -936,7 +936,7 @@
   "team": "PHI",
   "number": 18,
   "depth": 4,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
@@ -966,7 +966,7 @@
   "team": "PIT",
   "number": 16,
   "depth": 3,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
@@ -1146,7 +1146,7 @@
   "team": "WAS",
   "number": 5,
   "depth": 1,
-  "injury": "Questionable",
+  "injury": "Out",
   "exp": 2
  },
  {
