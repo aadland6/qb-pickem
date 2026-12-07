@@ -150,6 +150,16 @@
   "exp": 0
  },
  {
+  "id": "11931",
+  "espn_id": null,
+  "name": "Austin Reed",
+  "team": "BAL",
+  "number": 16,
+  "depth": 99,
+  "injury": null,
+  "exp": 2
+ },
+ {
   "id": "4924",
   "espn_id": null,
   "name": "Zach Terrell",
@@ -275,7 +285,7 @@
   "name": "Sean Clifford",
   "team": "CIN",
   "number": 4,
-  "depth": 3,
+  "depth": 99,
   "injury": null,
   "exp": 3
  },
@@ -335,7 +345,7 @@
   "name": "Sam Howell",
   "team": "DAL",
   "number": 16,
-  "depth": 3,
+  "depth": 2,
   "injury": null,
   "exp": 4
  },
