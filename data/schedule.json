@@ -1331,13 +1331,6 @@
    "phase": "regular",
    "games": [
     {
-     "home": "SEA",
-     "away": "DAL",
-     "kickoff": "2026-12-08T01:15Z",
-     "espn_game_id": "401873108",
-     "status": "STATUS_SCHEDULED"
-    },
-    {
      "home": "LAR",
      "away": "KC",
      "kickoff": "2026-12-04T01:15Z",
@@ -1426,6 +1419,13 @@
      "away": "HOU",
      "kickoff": "2026-12-07T01:20Z",
      "espn_game_id": "401873107",
+     "status": "STATUS_FINAL"
+    },
+    {
+     "home": "SEA",
+     "away": "DAL",
+     "kickoff": "2026-12-08T01:15Z",
+     "espn_game_id": "401873108",
      "status": "STATUS_FINAL"
     }
    ]

@@ -50,24 +50,24 @@
   "exp": 0
  },
  {
-  "id": "11559",
-  "espn_id": null,
-  "name": "Michael Penix Jr.",
-  "team": "ATL",
-  "number": 9,
-  "depth": 1,
-  "injury": "Out",
-  "exp": 2
- },
- {
   "id": "829",
   "espn_id": 14012,
   "name": "Andy Dalton",
   "team": "ATL",
   "number": 13,
-  "depth": 2,
+  "depth": 1,
   "injury": null,
   "exp": 15
+ },
+ {
+  "id": "11559",
+  "espn_id": null,
+  "name": "Michael Penix Jr.",
+  "team": "ATL",
+  "number": 9,
+  "depth": 3,
+  "injury": "Out",
+  "exp": 2
  },
  {
   "id": "13602",
@@ -145,7 +145,7 @@
   "name": "Joe Fagnano",
   "team": "BAL",
   "number": 12,
-  "depth": 5,
+  "depth": 6,
   "injury": null,
   "exp": 0
  },
@@ -345,7 +345,7 @@
   "name": "Sam Howell",
   "team": "DAL",
   "number": 16,
-  "depth": 2,
+  "depth": 3,
   "injury": null,
   "exp": 4
  },
@@ -790,6 +790,16 @@
   "exp": 0
  },
  {
+  "id": "3357",
+  "espn_id": 2574511,
+  "name": "Brandon Allen",
+  "team": "NE",
+  "number": 12,
+  "depth": 99,
+  "injury": null,
+  "exp": 10
+ },
+ {
   "id": "11562",
   "espn_id": null,
   "name": "Spencer Rattler",
@@ -1016,7 +1026,7 @@
   "team": "SEA",
   "number": 17,
   "depth": 2,
-  "injury": null,
+  "injury": "Out",
   "exp": 9
  },
  {
