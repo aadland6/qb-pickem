@@ -65,8 +65,8 @@
   "name": "Michael Penix Jr.",
   "team": "ATL",
   "number": 9,
-  "depth": 3,
-  "injury": "Out",
+  "depth": 2,
+  "injury": "IR",
   "exp": 2
  },
  {
@@ -75,8 +75,8 @@
   "name": "Jack Strand",
   "team": "ATL",
   "number": 18,
-  "depth": 4,
-  "injury": "Out",
+  "depth": 3,
+  "injury": null,
   "exp": 0
  },
  {
@@ -226,7 +226,7 @@
   "team": "CAR",
   "number": 16,
   "depth": 3,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
@@ -236,7 +236,7 @@
   "team": "CHI",
   "number": 18,
   "depth": 1,
-  "injury": "Questionable",
+  "injury": null,
   "exp": 2
  },
  {
@@ -246,7 +246,7 @@
   "team": "CHI",
   "number": 11,
   "depth": 2,
-  "injury": "Out",
+  "injury": null,
   "exp": 14
  },
  {
@@ -266,7 +266,7 @@
   "team": "CIN",
   "number": 9,
   "depth": 1,
-  "injury": null,
+  "injury": "Questionable",
   "exp": 6
  },
  {
@@ -326,7 +326,7 @@
   "team": "CLE",
   "number": 15,
   "depth": 4,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
@@ -386,7 +386,7 @@
   "team": "DEN",
   "number": 4,
   "depth": 3,
-  "injury": "Out",
+  "injury": null,
   "exp": 5
  },
  {
@@ -496,7 +496,7 @@
   "team": "IND",
   "number": 4,
   "depth": 2,
-  "injury": "Out",
+  "injury": null,
   "exp": 5
  },
  {
@@ -576,7 +576,7 @@
   "team": "KC",
   "number": 19,
   "depth": 3,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
@@ -596,7 +596,7 @@
   "team": "LAC",
   "number": 6,
   "depth": 2,
-  "injury": "Out",
+  "injury": null,
   "exp": 7
  },
  {
@@ -626,7 +626,7 @@
   "team": "LAR",
   "number": 9,
   "depth": 1,
-  "injury": "Questionable",
+  "injury": null,
   "exp": 17
  },
  {
@@ -646,7 +646,7 @@
   "team": "LAR",
   "number": 15,
   "depth": 3,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
@@ -675,7 +675,7 @@
   "name": "Aidan O'Connell",
   "team": "LV",
   "number": 12,
-  "depth": 3,
+  "depth": 2,
   "injury": null,
   "exp": 3
  },
@@ -736,7 +736,7 @@
   "team": "MIN",
   "number": 11,
   "depth": 2,
-  "injury": "Out",
+  "injury": null,
   "exp": 10
  },
  {
@@ -756,7 +756,7 @@
   "team": "MIN",
   "number": 12,
   "depth": 4,
-  "injury": "Out",
+  "injury": null,
   "exp": 1
  },
  {
@@ -775,7 +775,7 @@
   "name": "Drake Maye",
   "team": "NE",
   "number": 10,
-  "depth": 2,
+  "depth": 3,
   "injury": "Out",
   "exp": 2
  },
@@ -785,7 +785,7 @@
   "name": "Behren Morton",
   "team": "NE",
   "number": 15,
-  "depth": 3,
+  "depth": 4,
   "injury": null,
   "exp": 0
  },
@@ -956,7 +956,7 @@
   "team": "PHI",
   "number": 18,
   "depth": 4,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
@@ -986,7 +986,7 @@
   "team": "PIT",
   "number": 16,
   "depth": 3,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
@@ -1026,7 +1026,7 @@
   "team": "SEA",
   "number": 17,
   "depth": 2,
-  "injury": "Out",
+  "injury": null,
   "exp": 9
  },
  {
@@ -1076,7 +1076,7 @@
   "team": "SF",
   "number": 10,
   "depth": 2,
-  "injury": null,
+  "injury": "Questionable",
   "exp": 5
  },
  {
@@ -1086,7 +1086,7 @@
   "team": "SF",
   "number": 14,
   "depth": 3,
-  "injury": "Out",
+  "injury": null,
   "exp": 1
  },
  {
@@ -1106,7 +1106,7 @@
   "team": "TB",
   "number": 16,
   "depth": 2,
-  "injury": "Out",
+  "injury": null,
   "exp": 7
  },
  {
@@ -1166,7 +1166,7 @@
   "team": "WAS",
   "number": 5,
   "depth": 1,
-  "injury": "Out",
+  "injury": "Questionable",
   "exp": 2
  },
  {
@@ -1186,7 +1186,7 @@
   "team": "WAS",
   "number": 16,
   "depth": 4,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
