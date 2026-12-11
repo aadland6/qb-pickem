@@ -65,7 +65,7 @@
   "name": "Michael Penix Jr.",
   "team": "ATL",
   "number": 9,
-  "depth": 2,
+  "depth": 3,
   "injury": "IR",
   "exp": 2
  },
@@ -75,7 +75,7 @@
   "name": "Jack Strand",
   "team": "ATL",
   "number": 18,
-  "depth": 3,
+  "depth": 4,
   "injury": null,
   "exp": 0
  },
@@ -266,7 +266,7 @@
   "team": "CIN",
   "number": 9,
   "depth": 1,
-  "injury": "Questionable",
+  "injury": null,
   "exp": 6
  },
  {
@@ -675,7 +675,7 @@
   "name": "Aidan O'Connell",
   "team": "LV",
   "number": 12,
-  "depth": 2,
+  "depth": 3,
   "injury": null,
   "exp": 3
  },
@@ -736,7 +736,7 @@
   "team": "MIN",
   "number": 11,
   "depth": 2,
-  "injury": null,
+  "injury": "Out",
   "exp": 10
  },
  {
@@ -756,7 +756,7 @@
   "team": "MIN",
   "number": 12,
   "depth": 4,
-  "injury": null,
+  "injury": "Out",
   "exp": 1
  },
  {
@@ -794,7 +794,7 @@
   "espn_id": 2574511,
   "name": "Brandon Allen",
   "team": "NE",
-  "number": 12,
+  "number": 17,
   "depth": 99,
   "injury": null,
   "exp": 10
@@ -1166,7 +1166,7 @@
   "team": "WAS",
   "number": 5,
   "depth": 1,
-  "injury": "Questionable",
+  "injury": null,
   "exp": 2
  },
  {
