@@ -1076,7 +1076,7 @@
   "team": "SF",
   "number": 10,
   "depth": 2,
-  "injury": "Questionable",
+  "injury": null,
   "exp": 5
  },
  {
