@@ -86,7 +86,7 @@
   "team": "ATL",
   "number": 18,
   "depth": 4,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
@@ -118,16 +118,6 @@
   "depth": 3,
   "injury": "IR",
   "exp": 6
- },
- {
-  "id": "4683",
-  "espn_id": 3042451,
-  "name": "Aaron Bailey",
-  "team": "BAL",
-  "number": 8,
-  "depth": 4,
-  "injury": null,
-  "exp": 1
  },
  {
   "id": "8206",
@@ -226,7 +216,7 @@
   "team": "CAR",
   "number": 16,
   "depth": 3,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
@@ -246,7 +236,7 @@
   "team": "CHI",
   "number": 11,
   "depth": 2,
-  "injury": null,
+  "injury": "Out",
   "exp": 14
  },
  {
@@ -326,7 +316,7 @@
   "team": "CLE",
   "number": 15,
   "depth": 4,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
@@ -386,7 +376,7 @@
   "team": "DEN",
   "number": 4,
   "depth": 3,
-  "injury": null,
+  "injury": "Out",
   "exp": 5
  },
  {
@@ -496,7 +486,7 @@
   "team": "IND",
   "number": 4,
   "depth": 2,
-  "injury": null,
+  "injury": "Out",
   "exp": 5
  },
  {
@@ -556,7 +546,7 @@
   "team": "KC",
   "number": 15,
   "depth": 1,
-  "injury": null,
+  "injury": "Questionable",
   "exp": 9
  },
  {
@@ -576,7 +566,7 @@
   "team": "KC",
   "number": 19,
   "depth": 3,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
@@ -594,9 +584,9 @@
   "espn_id": 3886812,
   "name": "Jake Browning",
   "team": "LAC",
-  "number": 6,
+  "number": 13,
   "depth": 2,
-  "injury": null,
+  "injury": "Out",
   "exp": 7
  },
  {
@@ -646,7 +636,7 @@
   "team": "LAR",
   "number": 15,
   "depth": 3,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
@@ -766,7 +756,7 @@
   "team": "NE",
   "number": 16,
   "depth": 1,
-  "injury": null,
+  "injury": "Questionable",
   "exp": 3
  },
  {
@@ -1026,7 +1016,7 @@
   "team": "SEA",
   "number": 17,
   "depth": 2,
-  "injury": null,
+  "injury": "Out",
   "exp": 9
  },
  {
@@ -1086,7 +1076,7 @@
   "team": "SF",
   "number": 14,
   "depth": 3,
-  "injury": null,
+  "injury": "Out",
   "exp": 1
  },
  {
@@ -1106,7 +1096,7 @@
   "team": "TB",
   "number": 16,
   "depth": 2,
-  "injury": null,
+  "injury": "Out",
   "exp": 7
  },
  {
@@ -1186,7 +1176,7 @@
   "team": "WAS",
   "number": 16,
   "depth": 4,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
