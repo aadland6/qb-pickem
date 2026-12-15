@@ -1435,13 +1435,6 @@
    "phase": "regular",
    "games": [
     {
-     "home": "JAX",
-     "away": "PIT",
-     "kickoff": "2026-12-15T01:15Z",
-     "espn_game_id": "401873123",
-     "status": "STATUS_IN_PROGRESS"
-    },
-    {
      "home": "NE",
      "away": "MIN",
      "kickoff": "2026-12-11T01:15Z",
@@ -1537,6 +1530,13 @@
      "away": "BUF",
      "kickoff": "2026-12-14T01:20Z",
      "espn_game_id": "401873122",
+     "status": "STATUS_FINAL"
+    },
+    {
+     "home": "JAX",
+     "away": "PIT",
+     "kickoff": "2026-12-15T01:15Z",
+     "espn_game_id": "401873123",
      "status": "STATUS_FINAL"
     }
    ]
