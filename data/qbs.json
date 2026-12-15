@@ -60,16 +60,6 @@
   "exp": 15
  },
  {
-  "id": "5870",
-  "espn_id": 3917792,
-  "name": "Daniel Jones",
-  "team": "ATL",
-  "number": 6,
-  "depth": 2,
-  "injury": null,
-  "exp": 7
- },
- {
   "id": "11559",
   "espn_id": null,
   "name": "Michael Penix Jr.",
@@ -88,6 +78,16 @@
   "depth": 4,
   "injury": "Out",
   "exp": 0
+ },
+ {
+  "id": "5870",
+  "espn_id": 3917792,
+  "name": "Daniel Jones",
+  "team": "ATL",
+  "number": 6,
+  "depth": 99,
+  "injury": null,
+  "exp": 7
  },
  {
   "id": "3257",
@@ -976,7 +976,7 @@
   "team": "PIT",
   "number": 16,
   "depth": 3,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
@@ -1066,7 +1066,7 @@
   "team": "SF",
   "number": 10,
   "depth": 2,
-  "injury": null,
+  "injury": "Questionable",
   "exp": 5
  },
  {
