@@ -36,7 +36,7 @@
   "team": "ARI",
   "number": 19,
   "depth": 4,
-  "injury": "Out",
+  "injury": "Questionable",
   "exp": 0
  },
  {
@@ -46,7 +46,7 @@
   "team": "ARI",
   "number": 18,
   "depth": 5,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
@@ -76,7 +76,7 @@
   "team": "ATL",
   "number": 18,
   "depth": 4,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
@@ -216,7 +216,7 @@
   "team": "CAR",
   "number": 16,
   "depth": 3,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
@@ -236,7 +236,7 @@
   "team": "CHI",
   "number": 11,
   "depth": 2,
-  "injury": "Out",
+  "injury": null,
   "exp": 14
  },
  {
@@ -316,7 +316,7 @@
   "team": "CLE",
   "number": 15,
   "depth": 4,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
@@ -376,7 +376,7 @@
   "team": "DEN",
   "number": 4,
   "depth": 3,
-  "injury": "Out",
+  "injury": null,
   "exp": 5
  },
  {
@@ -486,7 +486,7 @@
   "team": "IND",
   "number": 4,
   "depth": 2,
-  "injury": "Out",
+  "injury": null,
   "exp": 5
  },
  {
@@ -566,7 +566,7 @@
   "team": "KC",
   "number": 19,
   "depth": 3,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
@@ -584,9 +584,9 @@
   "espn_id": 3886812,
   "name": "Jake Browning",
   "team": "LAC",
-  "number": 6,
+  "number": 13,
   "depth": 2,
-  "injury": "Out",
+  "injury": null,
   "exp": 7
  },
  {
@@ -636,7 +636,7 @@
   "team": "LAR",
   "number": 15,
   "depth": 3,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
@@ -726,7 +726,7 @@
   "team": "MIN",
   "number": 11,
   "depth": 2,
-  "injury": "Out",
+  "injury": null,
   "exp": 10
  },
  {
@@ -746,7 +746,7 @@
   "team": "MIN",
   "number": 12,
   "depth": 4,
-  "injury": "Out",
+  "injury": null,
   "exp": 1
  },
  {
@@ -765,7 +765,7 @@
   "name": "Drake Maye",
   "team": "NE",
   "number": 10,
-  "depth": 2,
+  "depth": 3,
   "injury": "Out",
   "exp": 2
  },
@@ -775,7 +775,7 @@
   "name": "Behren Morton",
   "team": "NE",
   "number": 15,
-  "depth": 3,
+  "depth": 4,
   "injury": null,
   "exp": 0
  },
@@ -895,7 +895,7 @@
   "name": "Cade Klubnik",
   "team": "NYJ",
   "number": 10,
-  "depth": 2,
+  "depth": 3,
   "injury": null,
   "exp": 0
  },
@@ -976,7 +976,7 @@
   "team": "PIT",
   "number": 16,
   "depth": 3,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
@@ -1016,7 +1016,7 @@
   "team": "SEA",
   "number": 17,
   "depth": 2,
-  "injury": "Out",
+  "injury": null,
   "exp": 9
  },
  {
@@ -1076,7 +1076,7 @@
   "team": "SF",
   "number": 14,
   "depth": 3,
-  "injury": "Out",
+  "injury": null,
   "exp": 1
  },
  {
@@ -1096,7 +1096,7 @@
   "team": "TB",
   "number": 16,
   "depth": 2,
-  "injury": "Out",
+  "injury": null,
   "exp": 7
  },
  {
@@ -1176,7 +1176,7 @@
   "team": "WAS",
   "number": 16,
   "depth": 4,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
