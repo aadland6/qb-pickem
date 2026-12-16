@@ -584,7 +584,7 @@
   "espn_id": 3886812,
   "name": "Jake Browning",
   "team": "LAC",
-  "number": 13,
+  "number": 6,
   "depth": 2,
   "injury": "Out",
   "exp": 7
@@ -765,7 +765,7 @@
   "name": "Drake Maye",
   "team": "NE",
   "number": 10,
-  "depth": 3,
+  "depth": 2,
   "injury": "Out",
   "exp": 2
  },
@@ -775,7 +775,7 @@
   "name": "Behren Morton",
   "team": "NE",
   "number": 15,
-  "depth": 4,
+  "depth": 3,
   "injury": null,
   "exp": 0
  },
@@ -895,7 +895,7 @@
   "name": "Cade Klubnik",
   "team": "NYJ",
   "number": 10,
-  "depth": 3,
+  "depth": 2,
   "injury": null,
   "exp": 0
  },
