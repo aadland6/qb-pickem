@@ -525,7 +525,7 @@
   "name": "Quinn Ewers",
   "team": "JAX",
   "number": 10,
-  "depth": 3,
+  "depth": 2,
   "injury": null,
   "exp": 1
  },
@@ -1066,7 +1066,7 @@
   "team": "SF",
   "number": 10,
   "depth": 2,
-  "injury": "Questionable",
+  "injury": null,
   "exp": 5
  },
  {
