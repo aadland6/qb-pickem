@@ -256,7 +256,7 @@
   "team": "CIN",
   "number": 9,
   "depth": 1,
-  "injury": "Questionable",
+  "injury": null,
   "exp": 6
  },
  {
@@ -510,24 +510,24 @@
   "exp": 2
  },
  {
-  "id": "7523",
-  "espn_id": null,
-  "name": "Trevor Lawrence",
-  "team": "JAX",
-  "number": 16,
-  "depth": 1,
-  "injury": "Out",
-  "exp": 5
- },
- {
   "id": "12500",
   "espn_id": null,
   "name": "Quinn Ewers",
   "team": "JAX",
   "number": 10,
-  "depth": 2,
+  "depth": 1,
   "injury": null,
   "exp": 1
+ },
+ {
+  "id": "7523",
+  "espn_id": null,
+  "name": "Trevor Lawrence",
+  "team": "JAX",
+  "number": 16,
+  "depth": 2,
+  "injury": "Out",
+  "exp": 5
  },
  {
   "id": "11851",
@@ -680,24 +680,24 @@
   "exp": 7
  },
  {
-  "id": "12494",
-  "espn_id": null,
-  "name": "Kyle McCord",
-  "team": "MIA",
-  "number": 14,
-  "depth": 1,
-  "injury": null,
-  "exp": 1
- },
- {
   "id": "8161",
   "espn_id": null,
   "name": "Malik Willis",
   "team": "MIA",
   "number": 2,
-  "depth": 2,
+  "depth": 1,
   "injury": "IR",
   "exp": 4
+ },
+ {
+  "id": "12494",
+  "espn_id": null,
+  "name": "Kyle McCord",
+  "team": "MIA",
+  "number": 14,
+  "depth": 2,
+  "injury": null,
+  "exp": 1
  },
  {
   "id": "12538",

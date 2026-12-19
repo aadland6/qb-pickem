@@ -1546,13 +1546,6 @@
    "phase": "regular",
    "games": [
     {
-     "home": "LAC",
-     "away": "SF",
-     "kickoff": "2026-12-18T01:15Z",
-     "espn_game_id": "401873124",
-     "status": "STATUS_FINAL"
-    },
-    {
      "home": "PHI",
      "away": "SEA",
      "kickoff": "2026-12-19T22:00Z",
@@ -1565,6 +1558,13 @@
      "kickoff": "2026-12-20T01:20Z",
      "espn_game_id": "401873126",
      "status": "STATUS_SCHEDULED"
+    },
+    {
+     "home": "LAC",
+     "away": "SF",
+     "kickoff": "2026-12-18T01:15Z",
+     "espn_game_id": "401873124",
+     "status": "STATUS_FINAL"
     },
     {
      "home": "GB",
