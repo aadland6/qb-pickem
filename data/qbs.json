@@ -60,6 +60,16 @@
   "exp": 15
  },
  {
+  "id": "5870",
+  "espn_id": 3917792,
+  "name": "Daniel Jones",
+  "team": "ATL",
+  "number": 6,
+  "depth": 2,
+  "injury": null,
+  "exp": 7
+ },
+ {
   "id": "11559",
   "espn_id": null,
   "name": "Michael Penix Jr.",
@@ -78,16 +88,6 @@
   "depth": 4,
   "injury": null,
   "exp": 0
- },
- {
-  "id": "5870",
-  "espn_id": 3917792,
-  "name": "Daniel Jones",
-  "team": "ATL",
-  "number": 6,
-  "depth": 99,
-  "injury": null,
-  "exp": 7
  },
  {
   "id": "3257",
@@ -236,7 +236,7 @@
   "team": "CHI",
   "number": 11,
   "depth": 2,
-  "injury": null,
+  "injury": "Out",
   "exp": 14
  },
  {
@@ -535,7 +535,7 @@
   "name": "Carter Bradley",
   "team": "JAX",
   "number": 14,
-  "depth": 99,
+  "depth": 3,
   "injury": null,
   "exp": 2
  },
@@ -686,18 +686,8 @@
   "team": "MIA",
   "number": 2,
   "depth": 1,
-  "injury": "IR",
+  "injury": "Questionable",
   "exp": 4
- },
- {
-  "id": "12494",
-  "espn_id": null,
-  "name": "Kyle McCord",
-  "team": "MIA",
-  "number": 14,
-  "depth": 2,
-  "injury": null,
-  "exp": 1
  },
  {
   "id": "12538",
@@ -705,6 +695,16 @@
   "name": "Brady Cook",
   "team": "MIA",
   "number": 15,
+  "depth": 2,
+  "injury": null,
+  "exp": 1
+ },
+ {
+  "id": "12494",
+  "espn_id": null,
+  "name": "Kyle McCord",
+  "team": "MIA",
+  "number": 14,
   "depth": 3,
   "injury": null,
   "exp": 1
@@ -916,7 +916,7 @@
   "team": "PHI",
   "number": 14,
   "depth": 1,
-  "injury": null,
+  "injury": "Questionable",
   "exp": 2
  },
  {
@@ -946,7 +946,7 @@
   "team": "PHI",
   "number": 18,
   "depth": 4,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
@@ -1016,7 +1016,7 @@
   "team": "SEA",
   "number": 17,
   "depth": 2,
-  "injury": null,
+  "injury": "Out",
   "exp": 9
  },
  {
