@@ -6,7 +6,7 @@
   "team": "ARI",
   "number": 15,
   "depth": 1,
-  "injury": null,
+  "injury": "Out",
   "exp": 2
  },
  {
@@ -16,7 +16,7 @@
   "team": "ARI",
   "number": 9,
   "depth": 2,
-  "injury": null,
+  "injury": "Out",
   "exp": 18
  },
  {
@@ -36,7 +36,7 @@
   "team": "ARI",
   "number": 19,
   "depth": 4,
-  "injury": "Questionable",
+  "injury": null,
   "exp": 0
  },
  {
@@ -46,7 +46,7 @@
   "team": "ARI",
   "number": 18,
   "depth": 5,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
@@ -86,7 +86,7 @@
   "team": "ATL",
   "number": 18,
   "depth": 4,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
@@ -216,7 +216,7 @@
   "team": "CAR",
   "number": 16,
   "depth": 3,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
@@ -316,7 +316,7 @@
   "team": "CLE",
   "number": 15,
   "depth": 4,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
@@ -376,7 +376,7 @@
   "team": "DEN",
   "number": 4,
   "depth": 3,
-  "injury": null,
+  "injury": "Out",
   "exp": 5
  },
  {
@@ -486,7 +486,7 @@
   "team": "IND",
   "number": 4,
   "depth": 2,
-  "injury": null,
+  "injury": "Out",
   "exp": 5
  },
  {
@@ -636,7 +636,7 @@
   "team": "LAR",
   "number": 15,
   "depth": 3,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
@@ -686,7 +686,7 @@
   "team": "MIA",
   "number": 2,
   "depth": 1,
-  "injury": "Questionable",
+  "injury": null,
   "exp": 4
  },
  {
@@ -696,7 +696,7 @@
   "team": "MIA",
   "number": 15,
   "depth": 2,
-  "injury": null,
+  "injury": "Out",
   "exp": 1
  },
  {
@@ -726,7 +726,7 @@
   "team": "MIN",
   "number": 11,
   "depth": 2,
-  "injury": null,
+  "injury": "Out",
   "exp": 10
  },
  {
@@ -746,7 +746,7 @@
   "team": "MIN",
   "number": 12,
   "depth": 4,
-  "injury": null,
+  "injury": "Out",
   "exp": 1
  },
  {
@@ -910,22 +910,12 @@
   "exp": 3
  },
  {
-  "id": "11557",
-  "espn_id": null,
-  "name": "Joe Milton",
-  "team": "PHI",
-  "number": 14,
-  "depth": 1,
-  "injury": "Questionable",
-  "exp": 2
- },
- {
   "id": "6904",
   "espn_id": 4040715,
   "name": "Jalen Hurts",
   "team": "PHI",
   "number": 1,
-  "depth": 2,
+  "depth": 1,
   "injury": "IR",
   "exp": 6
  },
@@ -935,7 +925,7 @@
   "name": "Tanner McKee",
   "team": "PHI",
   "number": 16,
-  "depth": 3,
+  "depth": 2,
   "injury": null,
   "exp": 3
  },
@@ -945,9 +935,19 @@
   "name": "Cole Payton",
   "team": "PHI",
   "number": 18,
-  "depth": 4,
+  "depth": 3,
   "injury": "Out",
   "exp": 0
+ },
+ {
+  "id": "11557",
+  "espn_id": null,
+  "name": "Joe Milton",
+  "team": "PHI",
+  "number": 14,
+  "depth": 4,
+  "injury": "Questionable",
+  "exp": 2
  },
  {
   "id": "4972",
@@ -956,7 +956,7 @@
   "team": "PIT",
   "number": 2,
   "depth": 1,
-  "injury": null,
+  "injury": "Questionable",
   "exp": 8
  },
  {
@@ -976,7 +976,7 @@
   "team": "PIT",
   "number": 16,
   "depth": 3,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
@@ -1096,7 +1096,7 @@
   "team": "TB",
   "number": 16,
   "depth": 2,
-  "injury": null,
+  "injury": "Out",
   "exp": 7
  },
  {
@@ -1156,7 +1156,7 @@
   "team": "WAS",
   "number": 5,
   "depth": 1,
-  "injury": null,
+  "injury": "Questionable",
   "exp": 2
  },
  {
@@ -1176,7 +1176,7 @@
   "team": "WAS",
   "number": 16,
   "depth": 4,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
