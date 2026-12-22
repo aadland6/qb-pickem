@@ -1,11 +1,21 @@
 [
  {
+  "id": "13272",
+  "espn_id": null,
+  "name": "Carson Beck",
+  "team": "ARI",
+  "number": 19,
+  "depth": 1,
+  "injury": null,
+  "exp": 0
+ },
+ {
   "id": "11648",
   "espn_id": null,
   "name": "Kedon Slovis",
   "team": "ARI",
   "number": 15,
-  "depth": 1,
+  "depth": 2,
   "injury": "Out",
   "exp": 2
  },
@@ -15,7 +25,7 @@
   "name": "Josh Johnson",
   "team": "ARI",
   "number": 9,
-  "depth": 2,
+  "depth": 3,
   "injury": "Out",
   "exp": 18
  },
@@ -25,19 +35,9 @@
   "name": "Gardner Minshew II",
   "team": "ARI",
   "number": 15,
-  "depth": 3,
+  "depth": 4,
   "injury": "IR",
   "exp": 7
- },
- {
-  "id": "13272",
-  "espn_id": null,
-  "name": "Carson Beck",
-  "team": "ARI",
-  "number": 19,
-  "depth": 4,
-  "injury": null,
-  "exp": 0
  },
  {
   "id": "13428",
@@ -60,16 +60,6 @@
   "exp": 15
  },
  {
-  "id": "5870",
-  "espn_id": 3917792,
-  "name": "Daniel Jones",
-  "team": "ATL",
-  "number": 6,
-  "depth": 2,
-  "injury": null,
-  "exp": 7
- },
- {
   "id": "11559",
   "espn_id": null,
   "name": "Michael Penix Jr.",
@@ -88,6 +78,16 @@
   "depth": 4,
   "injury": "Out",
   "exp": 0
+ },
+ {
+  "id": "5870",
+  "espn_id": 3917792,
+  "name": "Daniel Jones",
+  "team": "ATL",
+  "number": 6,
+  "depth": 99,
+  "injury": null,
+  "exp": 7
  },
  {
   "id": "3257",
@@ -510,24 +510,24 @@
   "exp": 2
  },
  {
-  "id": "12500",
-  "espn_id": null,
-  "name": "Quinn Ewers",
-  "team": "JAX",
-  "number": 10,
-  "depth": 1,
-  "injury": null,
-  "exp": 1
- },
- {
   "id": "7523",
   "espn_id": null,
   "name": "Trevor Lawrence",
   "team": "JAX",
   "number": 16,
-  "depth": 2,
+  "depth": 1,
   "injury": "Out",
   "exp": 5
+ },
+ {
+  "id": "12500",
+  "espn_id": null,
+  "name": "Quinn Ewers",
+  "team": "JAX",
+  "number": 10,
+  "depth": 3,
+  "injury": null,
+  "exp": 1
  },
  {
   "id": "11851",
@@ -535,7 +535,7 @@
   "name": "Carter Bradley",
   "team": "JAX",
   "number": 14,
-  "depth": 3,
+  "depth": 99,
   "injury": null,
   "exp": 2
  },
@@ -566,7 +566,7 @@
   "team": "KC",
   "number": 19,
   "depth": 3,
-  "injury": null,
+  "injury": "Out",
   "exp": 0
  },
  {
@@ -756,7 +756,7 @@
   "team": "NE",
   "number": 16,
   "depth": 1,
-  "injury": "Questionable",
+  "injury": null,
   "exp": 3
  },
  {
@@ -910,34 +910,24 @@
   "exp": 3
  },
  {
-  "id": "6904",
-  "espn_id": 4040715,
-  "name": "Jalen Hurts",
-  "team": "PHI",
-  "number": 1,
-  "depth": 1,
-  "injury": "IR",
-  "exp": 6
- },
- {
   "id": "9230",
   "espn_id": null,
   "name": "Tanner McKee",
   "team": "PHI",
   "number": 16,
-  "depth": 2,
+  "depth": 1,
   "injury": null,
   "exp": 3
  },
  {
-  "id": "13335",
-  "espn_id": null,
-  "name": "Cole Payton",
+  "id": "6904",
+  "espn_id": 4040715,
+  "name": "Jalen Hurts",
   "team": "PHI",
-  "number": 18,
-  "depth": 3,
-  "injury": "Out",
-  "exp": 0
+  "number": 1,
+  "depth": 2,
+  "injury": "IR",
+  "exp": 6
  },
  {
   "id": "11557",
@@ -945,19 +935,19 @@
   "name": "Joe Milton",
   "team": "PHI",
   "number": 14,
-  "depth": 4,
+  "depth": 3,
   "injury": "Questionable",
   "exp": 2
  },
  {
-  "id": "4972",
-  "espn_id": 3116407,
-  "name": "Mason Rudolph",
-  "team": "PIT",
-  "number": 2,
-  "depth": 1,
-  "injury": "Questionable",
-  "exp": 8
+  "id": "13335",
+  "espn_id": null,
+  "name": "Cole Payton",
+  "team": "PHI",
+  "number": 18,
+  "depth": 4,
+  "injury": "Out",
+  "exp": 0
  },
  {
   "id": "12511",
@@ -965,9 +955,19 @@
   "name": "Will Howard",
   "team": "PIT",
   "number": 18,
-  "depth": 2,
+  "depth": 1,
   "injury": null,
   "exp": 1
+ },
+ {
+  "id": "4972",
+  "espn_id": 3116407,
+  "name": "Mason Rudolph",
+  "team": "PIT",
+  "number": 2,
+  "depth": 2,
+  "injury": "Out",
+  "exp": 8
  },
  {
   "id": "13289",
