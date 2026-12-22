@@ -1789,36 +1789,18 @@
      "status": "STATUS_SCHEDULED"
     },
     {
-     "home": "NE",
-     "away": "DEN",
-     "kickoff": "2027-01-03T05:00Z",
-     "espn_game_id": "401873157",
-     "status": "STATUS_SCHEDULED",
-     "tbd": true
+     "home": "JAX",
+     "away": "WAS",
+     "kickoff": "2027-01-02T21:30Z",
+     "espn_game_id": "401873160",
+     "status": "STATUS_SCHEDULED"
     },
     {
      "home": "LAC",
      "away": "KC",
-     "kickoff": "2027-01-03T05:00Z",
+     "kickoff": "2027-01-03T01:00Z",
      "espn_game_id": "401873158",
-     "status": "STATUS_SCHEDULED",
-     "tbd": true
-    },
-    {
-     "home": "TB",
-     "away": "LAR",
-     "kickoff": "2027-01-03T05:00Z",
-     "espn_game_id": "401873159",
-     "status": "STATUS_SCHEDULED",
-     "tbd": true
-    },
-    {
-     "home": "JAX",
-     "away": "WAS",
-     "kickoff": "2027-01-03T05:00Z",
-     "espn_game_id": "401873160",
-     "status": "STATUS_SCHEDULED",
-     "tbd": true
+     "status": "STATUS_SCHEDULED"
     },
     {
      "home": "ATL",
@@ -1863,6 +1845,13 @@
      "status": "STATUS_SCHEDULED"
     },
     {
+     "home": "TB",
+     "away": "LAR",
+     "kickoff": "2027-01-03T18:00Z",
+     "espn_game_id": "401873159",
+     "status": "STATUS_SCHEDULED"
+    },
+    {
      "home": "CAR",
      "away": "SEA",
      "kickoff": "2027-01-03T18:00Z",
@@ -1886,8 +1875,15 @@
     {
      "home": "SF",
      "away": "PHI",
-     "kickoff": "2027-01-04T01:20Z",
+     "kickoff": "2027-01-03T21:25Z",
      "espn_game_id": "401873170",
+     "status": "STATUS_SCHEDULED"
+    },
+    {
+     "home": "NE",
+     "away": "DEN",
+     "kickoff": "2027-01-04T01:20Z",
+     "espn_game_id": "401873157",
      "status": "STATUS_SCHEDULED"
     },
     {
