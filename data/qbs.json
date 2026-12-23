@@ -10,23 +10,13 @@
   "exp": 0
  },
  {
-  "id": "11648",
-  "espn_id": null,
-  "name": "Kedon Slovis",
-  "team": "ARI",
-  "number": 15,
-  "depth": 2,
-  "injury": "Out",
-  "exp": 2
- },
- {
   "id": "260",
   "espn_id": 11394,
   "name": "Josh Johnson",
   "team": "ARI",
   "number": 9,
-  "depth": 3,
-  "injury": "Out",
+  "depth": 2,
+  "injury": null,
   "exp": 18
  },
  {
@@ -35,9 +25,19 @@
   "name": "Gardner Minshew II",
   "team": "ARI",
   "number": 15,
-  "depth": 4,
+  "depth": 3,
   "injury": "IR",
   "exp": 7
+ },
+ {
+  "id": "11648",
+  "espn_id": null,
+  "name": "Kedon Slovis",
+  "team": "ARI",
+  "number": 15,
+  "depth": 4,
+  "injury": "Questionable",
+  "exp": 2
  },
  {
   "id": "13428",
@@ -46,7 +46,7 @@
   "team": "ARI",
   "number": 18,
   "depth": 5,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
@@ -76,7 +76,7 @@
   "team": "ATL",
   "number": 18,
   "depth": 4,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
@@ -216,7 +216,7 @@
   "team": "CAR",
   "number": 16,
   "depth": 3,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
@@ -236,7 +236,7 @@
   "team": "CHI",
   "number": 11,
   "depth": 2,
-  "injury": "Out",
+  "injury": null,
   "exp": 14
  },
  {
@@ -256,7 +256,7 @@
   "team": "CIN",
   "number": 9,
   "depth": 1,
-  "injury": null,
+  "injury": "Questionable",
   "exp": 6
  },
  {
@@ -316,7 +316,7 @@
   "team": "CLE",
   "number": 15,
   "depth": 4,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
@@ -376,7 +376,7 @@
   "team": "DEN",
   "number": 4,
   "depth": 3,
-  "injury": "Out",
+  "injury": null,
   "exp": 5
  },
  {
@@ -486,7 +486,7 @@
   "team": "IND",
   "number": 4,
   "depth": 2,
-  "injury": "Out",
+  "injury": null,
   "exp": 5
  },
  {
@@ -516,7 +516,7 @@
   "team": "JAX",
   "number": 16,
   "depth": 1,
-  "injury": "Out",
+  "injury": "Questionable",
   "exp": 5
  },
  {
@@ -566,7 +566,7 @@
   "team": "KC",
   "number": 19,
   "depth": 3,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
@@ -586,7 +586,7 @@
   "team": "LAC",
   "number": 13,
   "depth": 2,
-  "injury": "Out",
+  "injury": null,
   "exp": 7
  },
  {
@@ -636,7 +636,7 @@
   "team": "LAR",
   "number": 15,
   "depth": 3,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
@@ -696,7 +696,7 @@
   "team": "MIA",
   "number": 15,
   "depth": 2,
-  "injury": "Out",
+  "injury": null,
   "exp": 1
  },
  {
@@ -726,7 +726,7 @@
   "team": "MIN",
   "number": 11,
   "depth": 2,
-  "injury": "Out",
+  "injury": "Questionable",
   "exp": 10
  },
  {
@@ -746,7 +746,7 @@
   "team": "MIN",
   "number": 12,
   "depth": 4,
-  "injury": "Out",
+  "injury": null,
   "exp": 1
  },
  {
@@ -936,7 +936,7 @@
   "team": "PHI",
   "number": 14,
   "depth": 3,
-  "injury": "Questionable",
+  "injury": "Doubtful",
   "exp": 2
  },
  {
@@ -946,7 +946,7 @@
   "team": "PHI",
   "number": 18,
   "depth": 4,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
@@ -976,7 +976,7 @@
   "team": "PIT",
   "number": 16,
   "depth": 3,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
@@ -1016,7 +1016,7 @@
   "team": "SEA",
   "number": 17,
   "depth": 2,
-  "injury": "Out",
+  "injury": null,
   "exp": 9
  },
  {
@@ -1076,7 +1076,7 @@
   "team": "SF",
   "number": 14,
   "depth": 3,
-  "injury": "Out",
+  "injury": null,
   "exp": 1
  },
  {
@@ -1096,7 +1096,7 @@
   "team": "TB",
   "number": 16,
   "depth": 2,
-  "injury": "Out",
+  "injury": null,
   "exp": 7
  },
  {
@@ -1156,7 +1156,7 @@
   "team": "WAS",
   "number": 5,
   "depth": 1,
-  "injury": "Questionable",
+  "injury": null,
   "exp": 2
  },
  {
@@ -1176,7 +1176,7 @@
   "team": "WAS",
   "number": 16,
   "depth": 4,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
