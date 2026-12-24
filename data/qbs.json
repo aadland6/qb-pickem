@@ -50,24 +50,24 @@
   "exp": 0
  },
  {
-  "id": "829",
-  "espn_id": 14012,
-  "name": "Andy Dalton",
-  "team": "ATL",
-  "number": 13,
-  "depth": 1,
-  "injury": null,
-  "exp": 15
- },
- {
   "id": "11559",
   "espn_id": null,
   "name": "Michael Penix Jr.",
   "team": "ATL",
   "number": 9,
-  "depth": 3,
+  "depth": 2,
   "injury": "IR",
   "exp": 2
+ },
+ {
+  "id": "829",
+  "espn_id": 14012,
+  "name": "Andy Dalton",
+  "team": "ATL",
+  "number": 13,
+  "depth": 3,
+  "injury": null,
+  "exp": 15
  },
  {
   "id": "13602",
@@ -526,7 +526,7 @@
   "team": "JAX",
   "number": 10,
   "depth": 3,
-  "injury": null,
+  "injury": "Questionable",
   "exp": 1
  },
  {
@@ -726,7 +726,7 @@
   "team": "MIN",
   "number": 11,
   "depth": 2,
-  "injury": "Questionable",
+  "injury": null,
   "exp": 10
  },
  {
@@ -756,7 +756,7 @@
   "team": "NE",
   "number": 16,
   "depth": 1,
-  "injury": null,
+  "injury": "Questionable",
   "exp": 3
  },
  {
@@ -936,7 +936,7 @@
   "team": "PHI",
   "number": 14,
   "depth": 3,
-  "injury": "Doubtful",
+  "injury": "IR",
   "exp": 2
  },
  {
@@ -965,7 +965,7 @@
   "name": "Mason Rudolph",
   "team": "PIT",
   "number": 2,
-  "depth": 2,
+  "depth": 3,
   "injury": "Out",
   "exp": 8
  },
@@ -975,7 +975,7 @@
   "name": "Drew Allar",
   "team": "PIT",
   "number": 16,
-  "depth": 3,
+  "depth": 4,
   "injury": null,
   "exp": 0
  },
@@ -988,6 +988,16 @@
   "depth": 99,
   "injury": null,
   "exp": 18
+ },
+ {
+  "id": "4574",
+  "espn_id": 2972515,
+  "name": "Cooper Rush",
+  "team": "PIT",
+  "number": 0,
+  "depth": 99,
+  "injury": null,
+  "exp": 9
  },
  {
   "id": "4926",
