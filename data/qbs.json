@@ -236,7 +236,7 @@
   "team": "CHI",
   "number": 11,
   "depth": 2,
-  "injury": null,
+  "injury": "Out",
   "exp": 14
  },
  {
@@ -256,7 +256,7 @@
   "team": "CIN",
   "number": 9,
   "depth": 1,
-  "injury": "Questionable",
+  "injury": null,
   "exp": 6
  },
  {
@@ -516,7 +516,7 @@
   "team": "JAX",
   "number": 16,
   "depth": 1,
-  "injury": "Questionable",
+  "injury": null,
   "exp": 5
  },
  {
