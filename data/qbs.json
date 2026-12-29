@@ -50,14 +50,14 @@
   "exp": 0
  },
  {
-  "id": "5870",
-  "espn_id": 3917792,
-  "name": "Daniel Jones",
+  "id": "11559",
+  "espn_id": null,
+  "name": "Michael Penix Jr.",
   "team": "ATL",
-  "number": 6,
-  "depth": 1,
-  "injury": null,
-  "exp": 7
+  "number": 9,
+  "depth": 2,
+  "injury": "IR",
+  "exp": 2
  },
  {
   "id": "829",
@@ -65,19 +65,9 @@
   "name": "Andy Dalton",
   "team": "ATL",
   "number": 13,
-  "depth": 2,
+  "depth": 3,
   "injury": null,
   "exp": 15
- },
- {
-  "id": "11559",
-  "espn_id": null,
-  "name": "Michael Penix Jr.",
-  "team": "ATL",
-  "number": 9,
-  "depth": 3,
-  "injury": "IR",
-  "exp": 2
  },
  {
   "id": "13602",
@@ -88,6 +78,16 @@
   "depth": 4,
   "injury": "Out",
   "exp": 0
+ },
+ {
+  "id": "5870",
+  "espn_id": 3917792,
+  "name": "Daniel Jones",
+  "team": "ATL",
+  "number": 6,
+  "depth": 99,
+  "injury": null,
+  "exp": 7
  },
  {
   "id": "3257",
@@ -680,13 +680,23 @@
   "exp": 7
  },
  {
+  "id": "12494",
+  "espn_id": null,
+  "name": "Kyle McCord",
+  "team": "MIA",
+  "number": 14,
+  "depth": 1,
+  "injury": null,
+  "exp": 1
+ },
+ {
   "id": "8161",
   "espn_id": null,
   "name": "Malik Willis",
   "team": "MIA",
   "number": 2,
-  "depth": 1,
-  "injury": "Questionable",
+  "depth": 2,
+  "injury": "Out",
   "exp": 4
  },
  {
@@ -695,18 +705,8 @@
   "name": "Brady Cook",
   "team": "MIA",
   "number": 15,
-  "depth": 2,
-  "injury": "Out",
-  "exp": 1
- },
- {
-  "id": "12494",
-  "espn_id": null,
-  "name": "Kyle McCord",
-  "team": "MIA",
-  "number": 14,
   "depth": 3,
-  "injury": null,
+  "injury": "Out",
   "exp": 1
  },
  {
@@ -836,7 +836,7 @@
   "team": "NYG",
   "number": 18,
   "depth": 1,
-  "injury": null,
+  "injury": "Questionable",
   "exp": 2
  },
  {
@@ -880,24 +880,24 @@
   "exp": 3
  },
  {
-  "id": "1373",
-  "espn_id": 15864,
-  "name": "Geno Smith",
-  "team": "NYJ",
-  "number": 7,
-  "depth": 1,
-  "injury": "Out",
-  "exp": 13
- },
- {
   "id": "13303",
   "espn_id": null,
   "name": "Cade Klubnik",
   "team": "NYJ",
   "number": 10,
-  "depth": 3,
+  "depth": 1,
   "injury": null,
   "exp": 0
+ },
+ {
+  "id": "1373",
+  "espn_id": 15864,
+  "name": "Geno Smith",
+  "team": "NYJ",
+  "number": 7,
+  "depth": 2,
+  "injury": "Out",
+  "exp": 13
  },
  {
   "id": "9999",
@@ -950,12 +950,22 @@
   "exp": 0
  },
  {
+  "id": "13289",
+  "espn_id": null,
+  "name": "Drew Allar",
+  "team": "PIT",
+  "number": 16,
+  "depth": 1,
+  "injury": null,
+  "exp": 0
+ },
+ {
   "id": "12511",
   "espn_id": null,
   "name": "Will Howard",
   "team": "PIT",
   "number": 18,
-  "depth": 1,
+  "depth": 2,
   "injury": null,
   "exp": 1
  },
@@ -965,7 +975,7 @@
   "name": "Cooper Rush",
   "team": "PIT",
   "number": 0,
-  "depth": 2,
+  "depth": 3,
   "injury": "Out",
   "exp": 9
  },
@@ -975,19 +985,9 @@
   "name": "Mason Rudolph",
   "team": "PIT",
   "number": 2,
-  "depth": 3,
+  "depth": 4,
   "injury": "Out",
   "exp": 8
- },
- {
-  "id": "13289",
-  "espn_id": null,
-  "name": "Drew Allar",
-  "team": "PIT",
-  "number": 16,
-  "depth": 4,
-  "injury": null,
-  "exp": 0
  },
  {
   "id": "138",
