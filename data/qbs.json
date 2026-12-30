@@ -36,7 +36,7 @@
   "team": "ARI",
   "number": 15,
   "depth": 4,
-  "injury": "Out",
+  "injury": "Questionable",
   "exp": 2
  },
  {
@@ -46,37 +46,7 @@
   "team": "ARI",
   "number": 18,
   "depth": 5,
-  "injury": "Out",
-  "exp": 0
- },
- {
-  "id": "11559",
-  "espn_id": null,
-  "name": "Michael Penix Jr.",
-  "team": "ATL",
-  "number": 9,
-  "depth": 2,
-  "injury": "IR",
-  "exp": 2
- },
- {
-  "id": "829",
-  "espn_id": 14012,
-  "name": "Andy Dalton",
-  "team": "ATL",
-  "number": 13,
-  "depth": 3,
   "injury": null,
-  "exp": 15
- },
- {
-  "id": "13602",
-  "espn_id": null,
-  "name": "Jack Strand",
-  "team": "ATL",
-  "number": 18,
-  "depth": 4,
-  "injury": "Out",
   "exp": 0
  },
  {
@@ -85,9 +55,39 @@
   "name": "Daniel Jones",
   "team": "ATL",
   "number": 6,
-  "depth": 99,
+  "depth": 1,
   "injury": null,
   "exp": 7
+ },
+ {
+  "id": "829",
+  "espn_id": 14012,
+  "name": "Andy Dalton",
+  "team": "ATL",
+  "number": 13,
+  "depth": 2,
+  "injury": null,
+  "exp": 15
+ },
+ {
+  "id": "11559",
+  "espn_id": null,
+  "name": "Michael Penix Jr.",
+  "team": "ATL",
+  "number": 9,
+  "depth": 3,
+  "injury": "IR",
+  "exp": 2
+ },
+ {
+  "id": "13602",
+  "espn_id": null,
+  "name": "Jack Strand",
+  "team": "ATL",
+  "number": 18,
+  "depth": 4,
+  "injury": null,
+  "exp": 0
  },
  {
   "id": "3257",
@@ -216,7 +216,7 @@
   "team": "CAR",
   "number": 16,
   "depth": 3,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
@@ -236,7 +236,7 @@
   "team": "CHI",
   "number": 11,
   "depth": 2,
-  "injury": "Out",
+  "injury": null,
   "exp": 14
  },
  {
@@ -316,7 +316,7 @@
   "team": "CLE",
   "number": 15,
   "depth": 4,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
@@ -335,7 +335,7 @@
   "name": "Sam Howell",
   "team": "DAL",
   "number": 16,
-  "depth": 3,
+  "depth": 2,
   "injury": null,
   "exp": 4
  },
@@ -376,7 +376,7 @@
   "team": "DEN",
   "number": 4,
   "depth": 3,
-  "injury": "Out",
+  "injury": null,
   "exp": 5
  },
  {
@@ -476,7 +476,7 @@
   "team": "IND",
   "number": 5,
   "depth": 1,
-  "injury": "Questionable",
+  "injury": null,
   "exp": 3
  },
  {
@@ -486,7 +486,7 @@
   "team": "IND",
   "number": 4,
   "depth": 2,
-  "injury": "Out",
+  "injury": null,
   "exp": 5
  },
  {
@@ -566,7 +566,7 @@
   "team": "KC",
   "number": 19,
   "depth": 3,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
@@ -586,7 +586,7 @@
   "team": "LAC",
   "number": 13,
   "depth": 2,
-  "injury": "Out",
+  "injury": null,
   "exp": 7
  },
  {
@@ -626,7 +626,7 @@
   "team": "LAR",
   "number": 13,
   "depth": 2,
-  "injury": null,
+  "injury": "Sus",
   "exp": 3
  },
  {
@@ -636,7 +636,7 @@
   "team": "LAR",
   "number": 15,
   "depth": 3,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
@@ -696,7 +696,7 @@
   "team": "MIA",
   "number": 2,
   "depth": 2,
-  "injury": "Out",
+  "injury": "IR",
   "exp": 4
  },
  {
@@ -706,7 +706,7 @@
   "team": "MIA",
   "number": 15,
   "depth": 3,
-  "injury": "Out",
+  "injury": null,
   "exp": 1
  },
  {
@@ -726,7 +726,7 @@
   "team": "MIN",
   "number": 11,
   "depth": 2,
-  "injury": "Out",
+  "injury": null,
   "exp": 10
  },
  {
@@ -746,7 +746,7 @@
   "team": "MIN",
   "number": 12,
   "depth": 4,
-  "injury": "Out",
+  "injury": null,
   "exp": 1
  },
  {
@@ -830,24 +830,24 @@
   "exp": 8
  },
  {
-  "id": "11565",
-  "espn_id": null,
-  "name": "J.J. McCarthy",
-  "team": "NYG",
-  "number": 18,
-  "depth": 1,
-  "injury": "Questionable",
-  "exp": 2
- },
- {
   "id": "2306",
   "espn_id": 2969939,
   "name": "Jameis Winston",
   "team": "NYG",
   "number": 19,
-  "depth": 2,
+  "depth": 1,
   "injury": null,
   "exp": 11
+ },
+ {
+  "id": "11565",
+  "espn_id": null,
+  "name": "J.J. McCarthy",
+  "team": "NYG",
+  "number": 18,
+  "depth": 3,
+  "injury": "Out",
+  "exp": 2
  },
  {
   "id": "12508",
@@ -896,7 +896,7 @@
   "team": "NYJ",
   "number": 7,
   "depth": 2,
-  "injury": "Out",
+  "injury": "Questionable",
   "exp": 13
  },
  {
@@ -935,7 +935,7 @@
   "name": "Joe Milton",
   "team": "PHI",
   "number": 14,
-  "depth": 3,
+  "depth": 4,
   "injury": "IR",
   "exp": 2
  },
@@ -945,9 +945,19 @@
   "name": "Cole Payton",
   "team": "PHI",
   "number": 18,
-  "depth": 4,
+  "depth": 5,
   "injury": null,
   "exp": 0
+ },
+ {
+  "id": "11065",
+  "espn_id": null,
+  "name": "Adrian Martinez",
+  "team": "PHI",
+  "number": 9,
+  "depth": 99,
+  "injury": null,
+  "exp": 3
  },
  {
   "id": "13289",
@@ -960,23 +970,13 @@
   "exp": 0
  },
  {
-  "id": "12511",
-  "espn_id": null,
-  "name": "Will Howard",
-  "team": "PIT",
-  "number": 18,
-  "depth": 2,
-  "injury": null,
-  "exp": 1
- },
- {
   "id": "4574",
   "espn_id": 2972515,
   "name": "Cooper Rush",
   "team": "PIT",
   "number": 0,
-  "depth": 3,
-  "injury": "Out",
+  "depth": 2,
+  "injury": null,
   "exp": 9
  },
  {
@@ -985,9 +985,19 @@
   "name": "Mason Rudolph",
   "team": "PIT",
   "number": 2,
-  "depth": 4,
+  "depth": 3,
   "injury": "Out",
   "exp": 8
+ },
+ {
+  "id": "12511",
+  "espn_id": null,
+  "name": "Will Howard",
+  "team": "PIT",
+  "number": 18,
+  "depth": 4,
+  "injury": null,
+  "exp": 1
  },
  {
   "id": "138",
@@ -1026,7 +1036,7 @@
   "team": "SEA",
   "number": 17,
   "depth": 2,
-  "injury": "Out",
+  "injury": null,
   "exp": 9
  },
  {
@@ -1086,7 +1096,7 @@
   "team": "SF",
   "number": 14,
   "depth": 3,
-  "injury": "Out",
+  "injury": null,
   "exp": 1
  },
  {
@@ -1106,7 +1116,7 @@
   "team": "TB",
   "number": 16,
   "depth": 2,
-  "injury": "Out",
+  "injury": null,
   "exp": 7
  },
  {
@@ -1186,7 +1196,7 @@
   "team": "WAS",
   "number": 16,
   "depth": 4,
-  "injury": "Out",
+  "injury": null,
   "exp": 0
  },
  {
