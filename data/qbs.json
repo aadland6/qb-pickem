@@ -335,7 +335,7 @@
   "name": "Sam Howell",
   "team": "DAL",
   "number": 16,
-  "depth": 2,
+  "depth": 3,
   "injury": null,
   "exp": 4
  },
@@ -756,7 +756,7 @@
   "team": "NE",
   "number": 16,
   "depth": 1,
-  "injury": null,
+  "injury": "Questionable",
   "exp": 3
  },
  {
@@ -816,7 +816,7 @@
   "team": "NO",
   "number": 6,
   "depth": 3,
-  "injury": "Out",
+  "injury": "IR",
   "exp": 1
  },
  {
@@ -880,24 +880,24 @@
   "exp": 3
  },
  {
-  "id": "13303",
-  "espn_id": null,
-  "name": "Cade Klubnik",
-  "team": "NYJ",
-  "number": 10,
-  "depth": 1,
-  "injury": null,
-  "exp": 0
- },
- {
   "id": "1373",
   "espn_id": 15864,
   "name": "Geno Smith",
   "team": "NYJ",
   "number": 7,
-  "depth": 2,
+  "depth": 1,
   "injury": "Questionable",
   "exp": 13
+ },
+ {
+  "id": "13303",
+  "espn_id": null,
+  "name": "Cade Klubnik",
+  "team": "NYJ",
+  "number": 10,
+  "depth": 2,
+  "injury": null,
+  "exp": 0
  },
  {
   "id": "9999",
@@ -935,7 +935,7 @@
   "name": "Joe Milton",
   "team": "PHI",
   "number": 14,
-  "depth": 4,
+  "depth": 3,
   "injury": "IR",
   "exp": 2
  },
@@ -945,7 +945,7 @@
   "name": "Cole Payton",
   "team": "PHI",
   "number": 18,
-  "depth": 5,
+  "depth": 4,
   "injury": null,
   "exp": 0
  },
@@ -954,7 +954,7 @@
   "espn_id": null,
   "name": "Adrian Martinez",
   "team": "PHI",
-  "number": 9,
+  "number": 0,
   "depth": 99,
   "injury": null,
   "exp": 3
